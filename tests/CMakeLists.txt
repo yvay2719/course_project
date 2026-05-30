@@ -5,6 +5,10 @@ add_executable(test_my_player test_my_player.cpp)
 target_link_libraries(test_my_player tttplayer)
 add_test(NAME smoke_test_player COMMAND ./test_my_player)
 
+add_executable(test_my_player_own test_my_player_own.cpp)
+target_link_libraries(test_my_player_own tttplayer)
+add_test(NAME test_my_player_own COMMAND ./test_my_player_own)
+
 add_executable(test_stats test_stats.cpp)
 target_link_libraries(test_stats tttplayer)
 add_test(NAME test_player_stats COMMAND ./test_stats)
